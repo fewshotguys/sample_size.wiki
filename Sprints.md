@@ -7,3 +7,12 @@
 * * https://arxiv.org/abs/1703.06870
 * * https://arxiv.org/abs/1708.02002
 * * http://openaccess.thecvf.com/content_ECCV_2018/papers/Ankan_Bansal_Zero-Shot_Object_Detection_ECCV_2018_paper.pdf
+
+# 05.03 -- 12.03
+* Обеспечить доступ на сервера - @dudevil @Norok
+* @everyone -- Запустить бейзлайн из репозитория (обучить на coco)
+* Сделать доклад по темам к 12.03:
+* * @kirillMouraviev -- [mask-RCNN](https://arxiv.org/abs/1703.06870)
+* * @antoshqa -- [ZSD](http://openaccess.thecvf.com/content_ECCV_2018/papers/Ankan_Bansal_Zero-Shot_Object_Detection_ECCV_2018_paper.pdf)
+* * @itisgrisha -- обзор по теме "влияние размера выборки на качество обученного детектора"
+* * @ploshkin -- [DSSD](https://arxiv.org/abs/1701.06659)
