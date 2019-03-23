@@ -1,4 +1,5 @@
 - [RepMet: Representative-based metric learning for classification and few-shotobject detection](https://arxiv.org/pdf/1806.04728.pdf)
+- [Few-shot Object Detection](https://pdfs.semanticscholar.org/04bd/29ec1ae0b64367ec37ddde51a0d8f8b7f670.pdf?_ga=2.149768374.1420359785.1553282787-468758109.1551040800)
 - [Learning where to look: Semantic-Guided Multi-Attention Localizationfor Zero-Shot Learning](https://arxiv.org/pdf/1903.00502.pdf)
 - [Few-Example Object Detectionwith Model Communication](https://arxiv.org/pdf/1706.08249.pdf)
 - [Zero-Shot Object Detection by HybridRegion Embedding](https://arxiv.org/pdf/1805.06157.pdf)
