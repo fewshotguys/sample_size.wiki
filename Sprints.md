@@ -21,3 +21,10 @@
 * Посмотреть пересечение классов mscoco и pascal -- @kirillMouraviev (mask-rcnn) @antoshka (DSSD)
 * Обучить mask-rcnn на pascal на шадовском сервере и зарепортить время -- @ploshkin @kde97
 * Взять сетку, обученную на mscoco и посмотреть, как она работает на pascal (с классами, которых нет в COCO) -- @kirillMouraviev (mask-rcnn) @antoshqa (DSSD)
+
+# 19.03 -- 26.03
+* Обеспечить доступ на сервера - @dudevil @Norok
+* Все: Обучить какой-нибудь бейзлайн на Pascal VOC07+12 train/val, зарепортить результаты на VOC07 test [тут](https://github.com/fewshotguys/sample_size/wiki/baseline).
+* Подготовить рассказ по статьям:
+* * @kde97: [RepMet](https://arxiv.org/pdf/1806.04728.pdf)
+* * @itisgrisha: [Китайцы](https://pdfs.semanticscholar.org/04bd/29ec1ae0b64367ec37ddde51a0d8f8b7f670.pdf?_ga=2.149768374.1420359785.1553282787-468758109.1551040800)
