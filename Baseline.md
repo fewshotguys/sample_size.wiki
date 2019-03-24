@@ -4,4 +4,5 @@ val: VOC07 test
 
 | date  |  user  | model |map@0.5  | config  | training time | notes  |
 |---|---|---|---|---|---|---|
-| 23.02.19  |  itisgrisha |ssd_mobilenet_v2_300x300 | 57.1  | [config](https://github.com/fewshotguys/sample_size/blob/master/configs/ssd_mobilenet_v2_merged_voc.config) | ~22h 15m on 2080ti | gradients' norms are growing over time |
+| 23.02.19  |  itisgrisha |ssd_mobilenet_v2_300x300 | 57.1  | [config](https://github.com/fewshotguys/sample_size/blob/master/configs/ssd_mobilenet_v2_merged_voc.config) | ~22h 15m on 2080ti | Gradients' norms are growing over time. Eval using moving average |
+| 24.02.19  |  itisgrisha | faster_rcnn_resnet_v1 | 69.8  | [config](https://github.com/fewshotguys/sample_size/blob/master/configs/faster_rcnn_resnet50_voc.config) | ~23h on 2080ti | Inputs' sizes varying from 600 to 1024 |
