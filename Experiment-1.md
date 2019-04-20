@@ -4,10 +4,10 @@ All models must be trained for 60k iteration using this [config](https://github.
 
 | Absent class | User | Config | Checkpoint | Notes |
 |--------------|------|--------|------------|-------|
-|   Aeroplane  |      |        |            |       |
-|     Bicycle  |      |        |            |       |
-|        Bird  |      |        |            |       |
-|      Boat    |      |        |            |       |
+|   Aeroplane  | itisgrisha |        |            |       |
+|     Bicycle  | itisgrisha |        |            |       |
+|        Bird  | itisgrisha |        |            |       |
+|      Boat    | itisgrisha |        |            |       |
 |     Bottle   |      |        |            |       |
 |     Bus      |      |        |            |       |
 |       Car    |      |        |            |       |
