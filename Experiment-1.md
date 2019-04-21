@@ -12,7 +12,7 @@ All models must be trained for 60k iteration using this [config](https://github.
 |     Bus      | antoshqa |        |            |       |
 |       Car    | antoshqa |        |            |       |
 |     Cat      | antoshqa |        |            |       |
-|   Chair      | antoshqa |        |            |       |
+|   Chair      | |        |            |       |
 |      Cow     |      |        |            |       |
 | Dining table |      |        |            |       |
 |      Dog     |      |        |            |       |
