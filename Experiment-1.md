@@ -8,11 +8,11 @@ All models must be trained for 60k iteration using this [config](https://github.
 |     Bicycle  | itisgrisha |        |            |       |
 |        Bird  | itisgrisha |        |            |       |
 |      Boat    | itisgrisha |        |            |       |
-|     Bottle   |      |        |            |       |
-|     Bus      |      |        |            |       |
-|       Car    |      |        |            |       |
-|     Cat      |      |        |            |       |
-|   Chair      |      |        |            |       |
+|     Bottle   | antoshqa |        |            |       |
+|     Bus      | antoshqa |        |            |       |
+|       Car    | antoshqa |        |            |       |
+|     Cat      | antoshqa |        |            |       |
+|   Chair      | antoshqa |        |            |       |
 |      Cow     |      |        |            |       |
 | Dining table |      |        |            |       |
 |      Dog     |      |        |            |       |
