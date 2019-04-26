@@ -4,10 +4,10 @@ All models must be trained for 60k iteration using this [config](https://github.
 
 | Absent class | User | Config | Checkpoint | Notes |
 |--------------|------|--------|------------|-------|
-|   Aeroplane  | itisgrisha |        |            |       |
-|     Bicycle  | itisgrisha |        |            |       |
-|        Bird  | itisgrisha |        |            |       |
-|      Boat    | itisgrisha |        |            |       |
+|   Aeroplane  | itisgrisha |   [config](https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/det_wo_aeroplane.config)     |  [ydisk](https://yadi.sk/d/fDwbkmmIZm7bRw/experiment_1_models/aeroplane)          |   trained for 70k iterations; map is averaged over all (20) class (so it is biased downwards)   |
+|     Bicycle  | itisgrisha |    [config](https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/det_wo_bicycle.config)    |    [ydisk](https://yadi.sk/d/fDwbkmmIZm7bRw/experiment_1_models/bicycle)         |   trained for 70k iterations; map is averaged over all (20) class (so it is biased downwards)    |
+|        Bird  | itisgrisha |    [config](https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/det_wo_bird.config)    |       [ydisk](https://yadi.sk/d/fDwbkmmIZm7bRw/experiment_1_models/bird)      |    trained for 70k iterations; map is averaged over all (20) class (so it is biased downwards)   |
+|      Boat    | itisgrisha |    [config](https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/det_wo_boat.config)    |     [ydisk](https://yadi.sk/d/fDwbkmmIZm7bRw/experiment_1_models/boat)        |    trained for 70k iterations; map is averaged over all (20) class (so it is biased downwards)   |
 |     Bottle   | antoshqa |        |            |       |
 |     Bus      | antoshqa |        |            |       |
 |       Car    | antoshqa |        |            |       |
