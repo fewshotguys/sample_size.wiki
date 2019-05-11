@@ -20,7 +20,7 @@ All models must be trained for 60k iteration using this [config](https://github.
 | motorbike    | kirillMouraviev |        |            |       |
 |    Person    | kirillMouraviev |        |            |       |
 | potted plant | kirillMouraviev |        |            |       |
-|    Sheep     | kirillMouraviev |        |            |       |
+|    Sheep     |      |        |            |       |
 |     Sofa     |      |        |            |       |
 |     Train    |      |        |            |       |
 |   Tvmonitor  |      |        |            |       |
