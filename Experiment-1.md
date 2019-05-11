@@ -16,11 +16,11 @@ All models must be trained for 60k iteration using this [config](https://github.
 |      Cow     | KSKovalev |        |            |       |
 | Dining table | KSKovalev |        |            |       |
 |      Dog     | KSKovalev |        |            |       |
-|    Horse     |      |        |            |       |
-| motorbike    |      |        |            |       |
-|    Person    |      |        |            |       |
-| potted plant |      |        |            |       |
-|    Sheep     |      |        |            |       |
+|    Horse     | kirillMouraviev |        |            |       |
+| motorbike    | kirillMouraviev |        |            |       |
+|    Person    | kirillMouraviev |        |            |       |
+| potted plant | kirillMouraviev |        |            |       |
+|    Sheep     | kirillMouraviev |        |            |       |
 |     Sofa     |      |        |            |       |
 |     Train    |      |        |            |       |
 |   Tvmonitor  |      |        |            |       |
