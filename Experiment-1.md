@@ -16,10 +16,10 @@ All models must be trained for 60k iteration using this [config](https://github.
 |      Cow     | KSKovalev |        |            |       |
 | Dining table | KSKovalev |        |            |       |
 |      Dog     | KSKovalev |        |            |       |
-|    Horse     | kirillMouraviev | [config](https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/ssd_resnet50_v1_fpn_retina_voc_wo_horse.config) |            |       |
-| motorbike    | kirillMouraviev | [config](https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/ssd_resnet50_v1_fpn_retina_voc_wo_motorbike.config) |            |       |
-|    Person    | kirillMouraviev | [config](https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/ssd_resnet50_v1_fpn_retina_voc_wo_person.config) |            |       |
-| potted plant | kirillMouraviev | [config](https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/ssd_resnet50_v1_fpn_retina_voc_wo_pottedplant.config) |            |       |
+|    Horse     | kirillMouraviev | [config](https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/ssd_resnet50_v1_fpn_retina_voc_wo_horse.config) | [ydisk](https://yadi.sk/d/1bc73FkXAJLS4Q/ssd_retina_resnet50_wo_horse) |       |
+| motorbike    | kirillMouraviev | [config](https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/ssd_resnet50_v1_fpn_retina_voc_wo_motorbike.config) | [ydisk](https://yadi.sk/d/1bc73FkXAJLS4Q/ssd_retina_resnet50_wo_motorbike) |       |
+|    Person    | kirillMouraviev | [config](https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/ssd_resnet50_v1_fpn_retina_voc_wo_person.config) | [ydisk](https://yadi.sk/d/1bc73FkXAJLS4Q/ssd_retina_resnet50_wo_person) |       |
+| potted plant | kirillMouraviev | [config](https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/ssd_resnet50_v1_fpn_retina_voc_wo_pottedplant.config) | [ydisk](https://yadi.sk/d/1bc73FkXAJLS4Q/ssd_retina_resnet50_wo_pottedplant) |       |
 |    Sheep     |      |        |            |       |
 |     Sofa     |      |        |            |       |
 |     Train    |      |        |            |       |
