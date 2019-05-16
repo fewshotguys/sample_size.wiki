@@ -12,10 +12,10 @@ All models must be trained for 60k iteration using this [config](https://github.
 |     Bus      | antoshqa |   [config](https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/ssd_resnet50_v1_fpn_retina_wo_bus.conf)     |    [yadisk](https://yadi.sk/d/9IMOASEhrF161Q)        |   trained for 70k iterations; map is averaged over all (20) class (so it is biased downwards)    |
 |       Car    | antoshqa |   [config](https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/ssd_resnet50_v1_fpn_retina_wo_car.conf)     |     [yadisk](https://yadi.sk/d/-i_IRu46beTkew)       |   trained for 70k iterations; map is averaged over all (20) class (so it is biased downwards)    |
 |     Cat      | antoshqa |   [config](https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/ssd_resnet50_v1_fpn_retina_wo_cat.conf)     |      [yadisk](https://yadi.sk/d/uePuTVCQL83-Bw)      |   trained for 70k iterations; map is averaged over all (20) class (so it is biased downwards)    |
-|   Chair      | KSKovalev |        |            |       |
-|      Cow     | KSKovalev |        |            |       |
-| Dining table | KSKovalev |        |            |       |
-|      Dog     | KSKovalev |        |            |       |
+|   Chair      | KSKovalev |  [config]  (https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/gt_chair.config)    |            |       |
+|      Cow     | KSKovalev |  [config]  (https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/gt_cow.config)    |            |       |
+| Dining table | KSKovalev |  [config]   (https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/gt_diningtable.config)   |            |       |
+|      Dog     | KSKovalev |  [config]  (https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/gt_dog.config)    |            |       |
 |    Horse     | kirillMouraviev | [config](https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/ssd_resnet50_v1_fpn_retina_voc_wo_horse.config) | [ydisk](https://yadi.sk/d/1bc73FkXAJLS4Q/ssd_retina_resnet50_wo_horse) | trained for 100k iterations; map is averaged over all (20) class (so it is biased downwards) |
 | motorbike    | kirillMouraviev | [config](https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/ssd_resnet50_v1_fpn_retina_voc_wo_motorbike.config) | [ydisk](https://yadi.sk/d/1bc73FkXAJLS4Q/ssd_retina_resnet50_wo_motorbike) | trained for 100k iterations; map is averaged over all (20) class (so it is biased downwards) |
 |    Person    | kirillMouraviev | [config](https://github.com/fewshotguys/sample_size/blob/master/configs/experiment_1/ssd_resnet50_v1_fpn_retina_voc_wo_person.config) | [ydisk](https://yadi.sk/d/1bc73FkXAJLS4Q/ssd_retina_resnet50_wo_person) | trained for 100k iterations; map is averaged over all (20) class (so it is biased downwards) |
